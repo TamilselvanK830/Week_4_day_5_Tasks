@@ -1,0 +1,43 @@
+
+[
+    {
+        "id": 1,
+        "resume": "Arun knows Python programming, Fast API and structured query language.",
+        "expected_skills": ["python", "fastapi", "sql"]
+    },
+    {
+        "id": 2,
+        "resume": "Priya develops applications using Java, JS and Django.",
+        "expected_skills": ["java", "javascript", "django"]
+    },
+    {
+        "id": 3,
+        "resume": "Ravi has experience in Python, ML and Pandas.",
+        "expected_skills": ["python", "machine learning", "pandas"]
+    },
+    {
+        "id": 4,
+        "resume": "Meena works with SQL, NumPy and Python programming.",
+        "expected_skills": ["sql", "numpy", "python"]
+    },
+    {
+        "id": 5,
+        "resume": "Kumar is experienced in TensorFlow, PyTorch and ML.",
+        "expected_skills": ["tensorflow", "pytorch", "machine learning"]
+    },
+    {
+        "id": 6,
+        "resume": "Divya is a Java and structured query language developer.",
+        "expected_skills": ["java", "sql"]
+    },
+    {
+        "id": 7,
+        "resume": "Suresh has skills in Fast API, Python and Django.",
+        "expected_skills": ["fastapi", "python", "django"]
+    },
+    {
+        "id": 8,
+        "resume": "Anitha works with Pandas, NumPy and JS.",
+        "expected_skills": ["pandas", "numpy", "javascript"]
+    }
+]
